@@ -631,3 +631,10 @@ Times are US Eastern. See `git log` for exact commit timestamps and `git diff` f
 - 💲 **5-30 B** price changed: n/a → $4,340+/month
 - ✅ **4-45 F** is now AVAILABLE (1 Bed | 1 Bath | 720 sq. ft.) · 1 unit(s) · $4,056+/month
 - 💲 **4-45 F** price changed: n/a → $4,056+/month
+
+## Dec 2, 2026, 6:54 PM — SecureCafe (leasing portal)
+
+- ✅ **5-30 B** is now AVAILABLE (1 Bed - 1 Bath | 667 sq.ft.) · $4,470.64
+- 💲 **5-30 B** price changed: n/a → $4,470.64
+- ✅ **4-45 F** is now AVAILABLE (1 Bed - 1 Bath | 720 sq.ft.) · $4,056.59
+- 💲 **4-45 F** price changed: n/a → $4,056.59
