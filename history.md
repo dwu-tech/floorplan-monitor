@@ -642,3 +642,7 @@ Times are US Eastern. See `git log` for exact commit timestamps and `git diff` f
 ## Dec 3, 2026, 7:59 PM — Heatherwood (marketing site)
 
 - ⛔ **4-45 F** is no longer available
+
+## Dec 3, 2026, 8:06 PM — SecureCafe (leasing portal)
+
+- ⛔ **4-45 F** is no longer available
