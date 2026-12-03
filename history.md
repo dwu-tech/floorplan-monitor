@@ -638,3 +638,7 @@ Times are US Eastern. See `git log` for exact commit timestamps and `git diff` f
 - 💲 **5-30 B** price changed: n/a → $4,470.64
 - ✅ **4-45 F** is now AVAILABLE (1 Bed - 1 Bath | 720 sq.ft.) · $4,056.59
 - 💲 **4-45 F** price changed: n/a → $4,056.59
+
+## Dec 3, 2026, 7:59 PM — Heatherwood (marketing site)
+
+- ⛔ **4-45 F** is no longer available
