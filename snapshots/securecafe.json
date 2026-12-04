@@ -30,8 +30,8 @@
   "32-57 C": {
     "name": "32-57 C",
     "layout": "3 Bed - 2 Bath | 1,305 sq.ft.",
-    "available": false,
+    "available": true,
     "units": null,
-    "price": null
+    "price": "$7,560.07"
   }
 }
