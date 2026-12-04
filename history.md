@@ -646,3 +646,8 @@ Times are US Eastern. See `git log` for exact commit timestamps and `git diff` f
 ## Dec 3, 2026, 8:06 PM — SecureCafe (leasing portal)
 
 - ⛔ **4-45 F** is no longer available
+
+## Dec 4, 2026, 10:09 AM — Heatherwood (marketing site)
+
+- ✅ **32-57 C** is now AVAILABLE (3 Beds | 2 Baths | 1,305 sq. ft.) · 1 unit(s) · $7,560+/month
+- 💲 **32-57 C** price changed: n/a → $7,560+/month
