@@ -660,3 +660,7 @@ Times are US Eastern. See `git log` for exact commit timestamps and `git diff` f
 ## Dec 8, 2026, 10:50 PM — SecureCafe (leasing portal)
 
 - ⛔ **5-30 B** is no longer available
+
+## Dec 8, 2026, 11:34 PM — Heatherwood (marketing site)
+
+- ⛔ **5-30 B** is no longer available
