@@ -656,3 +656,7 @@ Times are US Eastern. See `git log` for exact commit timestamps and `git diff` f
 
 - ✅ **32-57 C** is now AVAILABLE (3 Bed - 2 Bath | 1,305 sq.ft.) · $7,560.07
 - 💲 **32-57 C** price changed: n/a → $7,560.07
+
+## Dec 8, 2026, 10:50 PM — SecureCafe (leasing portal)
+
+- ⛔ **5-30 B** is no longer available
