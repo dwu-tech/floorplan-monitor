@@ -678,3 +678,8 @@ Times are US Eastern. See `git log` for exact commit timestamps and `git diff` f
 ## Dec 9, 2026, 7:11 AM — Heatherwood (marketing site)
 
 - ⛔ **5-30 B** is no longer available
+
+## Dec 9, 2026, 8:02 AM — Heatherwood (marketing site)
+
+- ✅ **5-30 B** is now AVAILABLE (1 Bed | 1 Bath | 667 sq. ft.) · 1 unit(s) · $4,340+/month
+- 💲 **5-30 B** price changed: n/a → $4,340+/month
