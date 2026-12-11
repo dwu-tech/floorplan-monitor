@@ -683,3 +683,17 @@ Times are US Eastern. See `git log` for exact commit timestamps and `git diff` f
 
 - ✅ **5-30 B** is now AVAILABLE (1 Bed | 1 Bath | 667 sq. ft.) · 1 unit(s) · $4,340+/month
 - 💲 **5-30 B** price changed: n/a → $4,340+/month
+
+## Dec 11, 2026, 4:14 AM — Heatherwood (marketing site)
+
+- 🆕 New floor plan **47-57 A** — 2 Beds | 2 Baths | 940 sq. ft. · Not available
+- ❌ Removed floor plan **5-45 H**
+- ❌ Removed floor plan **4-45 F**
+- ❌ Removed floor plan **32-57 E**
+
+## Dec 11, 2026, 4:14 AM — SecureCafe (leasing portal)
+
+- 🆕 New floor plan **47-57 A** — 2 Bed - 2 Bath | 940 sq.ft. · Not available
+- ❌ Removed floor plan **5-45 H**
+- ❌ Removed floor plan **4-45 F**
+- ❌ Removed floor plan **32-57 E**
