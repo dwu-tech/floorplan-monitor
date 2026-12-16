@@ -697,3 +697,8 @@ Times are US Eastern. See `git log` for exact commit timestamps and `git diff` f
 - ❌ Removed floor plan **5-45 H**
 - ❌ Removed floor plan **4-45 F**
 - ❌ Removed floor plan **32-57 E**
+
+## Dec 16, 2026, 5:59 AM — SecureCafe (leasing portal)
+
+- ✅ **47-57 A** is now AVAILABLE (2 Bed - 2 Bath | 940 sq.ft.) · $5,711.93
+- 💲 **47-57 A** price changed: n/a → $5,711.93

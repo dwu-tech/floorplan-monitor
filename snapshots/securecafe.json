@@ -9,9 +9,9 @@
   "47-57 A": {
     "name": "47-57 A",
     "layout": "2 Bed - 2 Bath | 940 sq.ft.",
-    "available": false,
+    "available": true,
     "units": null,
-    "price": null
+    "price": "$5,711.93"
   },
   "32-57 C": {
     "name": "32-57 C",
