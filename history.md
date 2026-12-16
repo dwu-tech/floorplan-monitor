@@ -702,3 +702,8 @@ Times are US Eastern. See `git log` for exact commit timestamps and `git diff` f
 
 - ✅ **47-57 A** is now AVAILABLE (2 Bed - 2 Bath | 940 sq.ft.) · $5,711.93
 - 💲 **47-57 A** price changed: n/a → $5,711.93
+
+## Dec 16, 2026, 3:00 PM — Heatherwood (marketing site)
+
+- ✅ **47-57 A** is now AVAILABLE (2 Beds | 2 Baths | 940 sq. ft.) · 1 unit(s) · $5,711+/month
+- 💲 **47-57 A** price changed: n/a → $5,711+/month
