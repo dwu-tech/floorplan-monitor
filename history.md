@@ -715,3 +715,8 @@ Times are US Eastern. See `git log` for exact commit timestamps and `git diff` f
 ## Dec 17, 2026, 11:46 PM — SecureCafe (leasing portal)
 
 - ⛔ **47-57 A** is no longer available
+
+## Dec 29, 2026, 6:38 PM — Heatherwood (marketing site)
+
+- ⛔ **5-30 B** is no longer available
+- ⛔ **32-57 C** is no longer available
