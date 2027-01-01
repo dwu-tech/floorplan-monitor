@@ -744,3 +744,8 @@ Times are US Eastern. See `git log` for exact commit timestamps and `git diff` f
 - 💲 **5-30 B** price changed: n/a → $4,340+/month
 - ✅ **32-57 C** is now AVAILABLE (3 Beds | 2 Baths | 1,305 sq. ft.) · 1 unit(s) · $7,560+/month
 - 💲 **32-57 C** price changed: n/a → $7,560+/month
+
+## Jan 1, 2027, 12:09 AM — Heatherwood (marketing site)
+
+- ⛔ **5-30 B** is no longer available
+- ⛔ **32-57 C** is no longer available
